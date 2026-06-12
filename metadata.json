@@ -1,0 +1,6 @@
+{
+  "name": "FlowTax",
+  "description": "Expert tax and finance assistant for freelancers, enabling income, expense, mileage, and invoice tracking with Gemini AI advice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
